@@ -30,6 +30,7 @@ models/**/model.cb
 catboost_info/
 mlruns/
 mlartifacts/
+mlflow.db
 
 # --- Archives ---
 *.zip
