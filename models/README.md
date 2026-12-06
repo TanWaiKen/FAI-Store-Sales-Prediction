@@ -5,7 +5,7 @@ model id `m-005fa57fd1c0431ba8e9725f732c3be9`) in MLflow's model format. It
 predicts `log1p(sales)` from the 31 features built in
 `notebooks/01_data_preprocessing.ipynb`.
 
-The weights file `model.cb` (about 97 MiB) is too large to keep in git, so it is
+The weights file `model.cb` (157 MB) is too large to keep in git, so it is
 published as a GitHub Release asset. Download it into place:
 
 ```bash
