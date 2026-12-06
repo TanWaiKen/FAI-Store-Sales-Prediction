@@ -1,0 +1,7 @@
+# Minimal dependencies to run only the Streamlit dashboard.
+streamlit>=1.55.0
+pandas
+numpy
+requests
+matplotlib
+scikit-learn
