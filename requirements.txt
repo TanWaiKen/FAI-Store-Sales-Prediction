@@ -1,0 +1,33 @@
+# Python 3.13.9 was used for the notebooks and the logged model.
+#
+# Exact versions recorded by MLflow for the tuned CatBoost model
+# (models/catboost_tuned/requirements.txt):
+mlflow==3.8.1
+catboost==1.2.10
+numpy==2.4.0
+pandas==2.3.3
+scipy==1.16.3
+
+# Exact versions were not recorded for these; minimums from the project's
+# original requirements file:
+xgboost>=1.7.0
+lightgbm>=3.3.0
+scikit-learn>=1.2.0
+optuna>=4.7.0
+matplotlib>=3.10.8
+seaborn>=0.13.2
+
+# S3 access from pandas (s3:// paths) and credentials from .env
+s3fs>=2023.1.0
+fsspec>=2023.1.0
+boto3>=1.26.0
+python-dotenv>=1.0.0
+
+# Dashboard
+streamlit>=1.55.0
+requests
+
+# Notebook helpers
+tqdm
+psutil
+ipykernel
